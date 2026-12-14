@@ -1,0 +1,83 @@
+/*Your CSS goes here.*/
+
+body {
+  margin: 0;
+  padding: 0 20px 60px;
+  background-color: #White;
+  color: Black;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 19px;
+  line-height: 1.65;
+}
+
+body {
+  max-width: 680px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 42px;
+  font-weight: 700;
+}
+
+
+h4 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: Gray;
+  margin-top: 0;
+  margin-bottom: 40px;
+  padding-bottom: 16px;
+ }
+
+
+h2 {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-top: 48px;
+  margin-bottom: 12px;
+  color: Black;
+}
+
+
+p {
+  margin-top: 0;
+  margin-bottom: 22px;
+}
+
+
+iframe {
+  display: block;
+  margin: 32px auto;
+}
+
+
+a {
+  color: Black;
+  text-decoration: underline;
+}
+
+
+
+@media (max-width: 680) {
+  body {
+    font-size: 17px;
+  }
+
+  h1 {
+    font-size: 30px;
+    margin-top: 30px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+}
